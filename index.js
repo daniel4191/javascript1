@@ -1,15 +1,10 @@
-let fruit = 'apple';
+let width1 = 10;
+let height1 = 20;
+let area1 = width1 * height1;
 
-switch (fruit) {
-  case 'apple': {
-    console.log('사과');
-    break;
-  }
-  case 'banana': {
-    console.log('바나나');
-    break;
-  }
-  default: {
-    console.log('우리가 찾는 과일이 아님');
-  }
-}
+let width2 = 100;
+let height2 = 200;
+let area2 = width2 * height2;
+
+console.log("면적: ", area1);
+console.log("면적: ", area2);
