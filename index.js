@@ -1,5 +1,6 @@
-const promise = new Promise(function (resolve, reject) {
-  setTimeout(() => {
-    console.log('안녕');
-  }, 500);
-});
+import lodash from "lodash";
+
+const arr = [1,1,1,2,2,1,1,4,4,3,2];
+const uniqueArr = lodash.uniqBy(arr);
+
+console.log(uniqueArr);
